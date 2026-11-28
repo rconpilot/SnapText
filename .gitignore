@@ -1,0 +1,6 @@
+lib/tesseract/*.js
+lib/tesseract/*.wasm
+lib/tesseract/lang/*.traineddata.gz
+.DS_Store
+Thumbs.db
+*.zip
