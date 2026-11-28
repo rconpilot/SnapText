@@ -1,5 +1,7 @@
 # SnapText — Chrome Extension (Manifest V3)
 
+![SnapText Demo](assets/snaptext-demo.gif)
+
 A lightweight, minimalist Chrome extension for extracting text from anywhere on the web — completely locally with zero backend dependencies.
 
 ## Features
